@@ -1,0 +1,206 @@
+{
+  "stores": [
+    {
+      "id": "1",
+      "name": "SuperStore"
+    },
+    {
+      "id": "2",
+      "name": "MegaShop"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "storeId": 1,
+      "name": "Electronics",
+      "description": "All kinds of electronic devices"
+    },
+    {
+      "id": "2",
+      "storeId": 1,
+      "name": "Furniture",
+      "description": "Home and office furniture"
+    },
+    {
+      "id": "3",
+      "storeId": 2,
+      "name": "Clothing",
+      "description": "Men and women clothing"
+    },
+    {
+      "name": "Sports",
+      "description": "Sporting goods and equipment",
+      "storeId": "2",
+      "id": "4"
+    },
+    {
+      "id": "5",
+      "storeId": 1,
+      "name": "Toys",
+      "description": "Toys for all ages"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "storeId": 1,
+      "categoryId": 1,
+      "name": "Smartphone XYZ",
+      "price": 599.99,
+      "units": 50
+    },
+    {
+      "id": "2",
+      "storeId": 1,
+      "categoryId": 2,
+      "name": "Office Chair",
+      "price": 129.99,
+      "units": 120
+    },
+    {
+      "id": "3",
+      "storeId": 2,
+      "categoryId": 3,
+      "name": "T-shirt Classic",
+      "price": 19.99,
+      "units": 300
+    },
+    {
+      "storeId": 2,
+      "categoryId": 4,
+      "name": "Yoga Mat",
+      "price": 25.99,
+      "units": 2,
+      "id": "4"
+    },
+    {
+      "id": "5",
+      "storeId": 1,
+      "categoryId": 5,
+      "name": "LEGO Set - Space Adventure",
+      "price": 39.99,
+      "units": 150
+    },
+    {
+      "id": "6",
+      "storeId": 2,
+      "categoryId": 4,
+      "name": "Football",
+      "price": 14.99,
+      "units": 200
+    },
+    {
+      "id": "7",
+      "storeId": 1,
+      "categoryId": 1,
+      "name": "Laptop Pro 15",
+      "price": 1199.99,
+      "units": 30
+    },
+    {
+      "id": "8",
+      "storeId": 2,
+      "categoryId": 3,
+      "name": "Leather Jacket",
+      "price": 89.99,
+      "units": 100
+    },
+    {
+      "id": "9",
+      "storeId": 1,
+      "categoryId": 2,
+      "name": "Wooden Desk",
+      "price": 199.99,
+      "units": 60
+    },
+    {
+      "id": "10",
+      "storeId": 1,
+      "categoryId": 5,
+      "name": "Dollhouse Set",
+      "price": 49.99,
+      "units": 180
+    },
+    {
+      "id": "11",
+      "storeId": 2,
+      "categoryId": 3,
+      "name": "Jeans - Slim Fit",
+      "price": 39.99,
+      "units": 150
+    },
+    {
+      "id": "12",
+      "storeId": 1,
+      "categoryId": 1,
+      "name": "Bluetooth Headphones",
+      "price": 79.99,
+      "units": 100
+    },
+    {
+      "id": "13",
+      "storeId": 2,
+      "categoryId": 4,
+      "name": "Dumbbells Set",
+      "price": 39.99,
+      "units": 120
+    },
+    {
+      "id": "14",
+      "storeId": 1,
+      "categoryId": 2,
+      "name": "Filing Cabinet",
+      "price": 159.99,
+      "units": 40
+    },
+    {
+      "id": "15",
+      "storeId": 2,
+      "categoryId": 4,
+      "name": "Tennis Racket",
+      "price": 69.99,
+      "units": 70
+    },
+    {
+      "id": "16",
+      "storeId": 1,
+      "categoryId": 5,
+      "name": "Toy Train Set",
+      "price": 59.99,
+      "units": 150
+    },
+    {
+      "id": "17",
+      "storeId": 1,
+      "categoryId": 1,
+      "name": "4K TV",
+      "price": 799.99,
+      "units": 40
+    },
+    {
+      "id": "18",
+      "storeId": 2,
+      "categoryId": 3,
+      "name": "Winter Jacket",
+      "price": 99.99,
+      "units": 110
+    },
+    {
+      "id": "19",
+      "storeId": 1,
+      "categoryId": 1,
+      "name": "Smartwatch S",
+      "price": 249.99,
+      "units": 75
+    },
+    {
+      "id": "20",
+      "storeId": 1,
+      "categoryId": 5,
+      "name": "Action Figure - Hero",
+      "price": 24.99,
+      "units": 250
+    }
+  ]
+}
