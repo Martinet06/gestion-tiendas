@@ -1,38 +1,56 @@
-# Gestion-tiendas
+# Gestión de Tiendas
 
-This template should help get you started developing with Vue 3 in Vite.
+Aplicación Vue.js para la gestión de tiendas y productos.
 
-## Recommended IDE Setup
+## Requisitos previos
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- Node.js (v20.19.0 o superior)
+- npm
 
-## Recommended Browser Setup
+## Instalación
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+1. Instalar dependencias:
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+2. Instalar json-server (si no está instalado):
 
-```sh
+```bash
+npm install -g json-server
+```
+
+## Inicialización
+
+### 1. Iniciar el servidor JSON (puerto 3000)
+
+En una terminal:
+
+```bash
+json-server --watch products.json --port 3000
+```
+
+### 2. Iniciar la aplicación Vue
+
+En otra terminal:
+
+```bash
 npm run dev
 ```
 
-### Compile and Minify for Production
+La aplicación estará disponible en `http://localhost:5173` (o el puerto que indique Vite).
 
-```sh
-npm run build
-```
+## Scripts disponibles
+
+| Comando | Descripción |
+|---------|-------------|
+| `npm run dev` | Inicia el servidor de desarrollo Vite |
+| `npm run build` | Compila el proyecto para producción |
+| `npm run preview` | Vista previa de la build de producción |
+
+## Estructura del proyecto
+
+- `src/` - Código fuente de la aplicación Vue
+- `products.json` - Datos mockeados para el servidor JSON
+- `index.html` - Punto de entrada de la aplicación
